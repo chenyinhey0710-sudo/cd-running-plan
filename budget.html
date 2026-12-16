@@ -505,6 +505,97 @@ div, img {
   margin-top: 6px;
 }
 
+/* ---------- 行程照片 ---------- */
+.photo-strip {
+  display: flex;
+  align-items: center;
+  margin-top: 13px;
+  padding: 8px 10px;
+  background: #0f1719;
+  border: 0.5px solid rgba(47, 211, 167, 0.18);
+  border-radius: 9px;
+  font-size: 10.5px;
+  color: #9aa7ac;
+  line-height: 1.55;
+}
+
+.photo-strip-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.photo-strip-off {
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #8d9a9f;
+}
+
+.photo-strip-link {
+  flex-shrink: 0;
+  margin-left: 8px;
+  color: #2fd3a7;
+}
+
+.photo-strip-err {
+  border-color: rgba(255, 122, 107, 0.25);
+  color: #ff7a6b;
+}
+
+.tl-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.tl-title-row .tl-title {
+  flex: 1;
+  min-width: 0;
+  padding-right: 7px;
+}
+
+.tl-photo-add {
+  flex-shrink: 0;
+  margin-top: 1px;
+  padding: 2px 8px;
+  border-radius: 499.5px;
+  border: 0.5px solid rgba(47, 211, 167, 0.35);
+  color: #2fd3a7;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.tl-photos {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.tl-photo-wrap {
+  position: relative;
+  width: 66px;
+  height: 66px;
+  margin: 0 6px 6px 0;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #141d20;
+}
+
+.tl-photo {
+  width: 100%;
+  height: 100%;
+}
+
+.tl-photo-mine {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  padding: 1px 5px;
+  border-radius: 499.5px;
+  background: #2fd3a7;
+  color: #06120f;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
 .hero-budget {
   height: 300px;
 }
@@ -966,6 +1057,143 @@ div, img {
   letter-spacing: 1px;
 }
 
+/* ---------- 同行空间 ---------- */
+.space-card {
+  margin: 23px 18px 0;
+  background: #0f1719;
+  border: 0.5px solid rgba(47, 211, 167, 0.2);
+  border-radius: 14px;
+  padding: 14px 15px;
+  box-sizing: border-box;
+}
+
+.space-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.space-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-top: 4px;
+  line-height: 1.35;
+  flex: 1;
+  padding-right: 8px;
+}
+
+.space-head .space-title {
+  margin-top: 0;
+}
+
+.space-badge {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: #06120f;
+  background: #2fd3a7;
+  border-radius: 499.5px;
+  padding: 2.5px 8px;
+}
+
+.space-members {
+  margin-top: 7px;
+  font-size: 11px;
+  color: #9aa7ac;
+  line-height: 1.6;
+}
+
+.space-code-row {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  padding: 8px 10px;
+  background: #141d20;
+  border-radius: 9px;
+}
+
+.space-code-label {
+  font-size: 10.5px;
+  letter-spacing: 1px;
+  color: #2fd3a7;
+  flex-shrink: 0;
+}
+
+.space-code {
+  flex: 1;
+  min-width: 0;
+  margin-left: 9px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  letter-spacing: 3.5px;
+  color: #f7f4ec;
+  white-space: nowrap;
+}
+
+.space-copy {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: #06120f;
+  background: #2fd3a7;
+  border-radius: 499.5px;
+  padding: 4px 11px;
+}
+
+.space-hint {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #8d9a9f;
+  line-height: 1.7;
+}
+
+.space-actions {
+  display: flex;
+  margin-top: 12px;
+}
+
+.space-btn {
+  flex: 1;
+  height: 39px;
+  border-radius: 499.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.5px solid rgba(255, 255, 255, 0.18);
+  color: #c7d0d3;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.space-btn-primary {
+  background: #2fd3a7;
+  border-color: #2fd3a7;
+  color: #06120f;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.space-error {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #ff7a6b;
+  line-height: 1.6;
+}
+
+.sheet-hint {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #8d9a9f;
+  line-height: 1.7;
+}
+
+.space-code-input {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
 .hero-pack {
   height: 320px;
 }
@@ -1421,7 +1649,7 @@ a, button, .day-card, .check, .todo, .group-head, .pack-reset { -webkit-tap-high
 </head>
 <body>
 <div class="page">
-<div class="topbar"><div class="topbar-row"><div class="brand"><span class="brand-dot">●</span>CD机逃跑计划</div><div class="topbar-tag">Spend</div></div></div><div class="hero hero-budget"><img class="hero-img" src="hero-dusk.jpg"><div class="hero-scrim"></div><div class="hero-inner" style="padding-top: 64px"><div class="eyebrow">SPENDING · 2026 WINTER</div><div class="h1">钱花在哪</div><div class="hero-sub">4 天 3 晚 · 随手记下每一笔，数据只在本机。</div></div></div><div class="spend"><div class="spend-label">已花费</div><div class="spend-line"><span class="spend-currency">¥</span><span class="spend-num" id="spend-num">0.00</span></div><div class="spend-sub">已记 <span id="entry-count">0</span> 笔 · 按实际支付记录，不自动分摊</div><div class="add-btn" id="add-btn">+ 记一笔</div></div><div class="section"><div class="eyebrow">LEDGER</div><div class="h2">明细</div><div class="section-sub">已记 <span id="entry-count-2">0</span> 笔，点任意一笔可删除。</div><div class="expenses is-hidden" id="expense-list"></div><div class="empty" id="empty-state"><div class="empty-title">还没有记录</div><div class="empty-sub">点上面的「记一笔」，把实际花掉的每一笔记下来。记录只保存在本机，换手机不同步。</div></div></div><div class="ref" id="budget-ref"><div class="ref-head" id="ref-head"><div class="ref-left"><div class="eyebrow">BEFORE YOU GO</div><div class="ref-title">行前预算参考</div><div class="ref-sub">1,400–2,700 元 / 人 · 点开看拆分</div></div><div class="ref-toggle" id="ref-toggle">+</div></div><div class="ref-body is-hidden" id="ref-body"><div class="ref-line"><span class="ref-num">1,400–2,700</span><span class="ref-unit">元 / 人</span></div><div class="ref-scope">2 人同行、房间平摊；不含机票、D8095、购物</div><div class="ref-rows"><div class="row"><div class="row-main"><div class="row-label">广州 → 白云机场</div><div class="row-note">网约车 130–180 元/车</div></div><div class="row-range">65–90</div></div><div class="row"><div class="row-main"><div class="row-label">龙嘉 → 长春站</div><div class="row-note">城际 9–10 元/人；打车 90–120 元/车</div></div><div class="row-range">5–60</div></div><div class="row"><div class="row-main"><div class="row-label">长春住宿 1 晚</div><div class="row-note">长春站附近 250–450 元/间</div></div><div class="row-range">125–225</div></div><div class="row"><div class="row-main"><div class="row-label">长春餐饮 + 市内交通</div><div class="row-note">含 1 顿晚饭</div></div><div class="row-range">80–150</div></div><div class="row"><div class="row-main"><div class="row-label">长白山住宿 1 晚</div><div class="row-note">二道白河 300–500 元/间；12-20 晚住延吉</div></div><div class="row-range">150–250</div></div><div class="row"><div class="row-main"><div class="row-label">长白山餐饮</div><div class="row-note">3 正餐 + 早餐</div></div><div class="row-range">200–300</div></div><div class="row"><div class="row-main"><div class="row-label">长白山镇内 / 景区打车</div><div class="row-note">站↔酒店、魔界、山门</div></div><div class="row-range">40–80</div></div><div class="row"><div class="row-main"><div class="row-label">魔界门票 + 漂流</div><div class="row-note">门票 68；漂流约 130–160</div></div><div class="row-range">200–230</div></div><div class="row"><div class="row-main"><div class="row-label">温泉 1–2 次</div><div class="row-note">按 1 次 100–200 估，两次按 350 上限</div></div><div class="row-range">100–350</div></div><div class="row"><div class="row-main"><div class="row-label">长白山 → 延吉车票</div><div class="row-note">D8091 二等（或 16:33 中转 85）</div></div><div class="row-range">85</div></div><div class="row"><div class="row-main"><div class="row-label">延吉住宿 1 晚</div><div class="row-note">延大 / 参花街附近 250–450 元/间</div></div><div class="row-range">125–225</div></div><div class="row"><div class="row-main"><div class="row-label">延吉餐饮 + 市内交通</div><div class="row-note">含水上市场、咖啡、午餐、打车</div></div><div class="row-range">150–250</div></div><div class="row"><div class="row-main"><div class="row-label">深圳机场 → 市区</div><div class="row-note">打车 100–160 元/车；接机已安排则 0</div></div><div class="row-range">50–80</div></div><div class="row"><div class="row-main"><div class="row-label">九元托运行李（如需）</div><div class="row-note">提前 App 加购比机场便宜</div></div><div class="row-range">0–200</div></div><div class="row"><div class="row-main"><div class="row-label">杂项（保险、暖宝宝等）</div></div><div class="row-range">50–100</div></div></div><div class="rows-foot">单位：元 / 人，按区间估算。</div><div class="eyebrow ref-notes-title">NOTES</div><div class="note"><div class="note-dot"></div><div class="note-text">单人出行：住宿和打车独担，在 2 人同行预算上再加约 600–1,200 元。</div></div><div class="note"><div class="note-dot"></div><div class="note-text">选 A 北坡：把「魔界 + 漂流（200–230）」换成「北坡门票套票（305）」，总价基本持平或略高。</div></div><div class="note"><div class="note-dot"></div><div class="note-text">带滑雪（万达）：另加雪票约 400–500/天 + 松江河往返交通，至少再加 1 天，不建议塞进这趟。</div></div><div class="note"><div class="note-dot"></div><div class="note-text">住宿旺季会涨，越早订越好。</div></div></div></div><a class="cta" href="tips.html"><div class="cta-text">看预订清单</div><div class="cta-arrow">→</div></a><div class="foot"><div class="foot-brand">CD机逃跑计划</div><div class="foot-line"></div><div class="foot-text">数据截至 2026-12-16。车次、票价、营业时间均为 2026-12-16 查询，可能变动；出行前以 12306、航司 App 和景区官方为准。</div></div><div class="sheet-mask is-hidden" id="sheet-mask"><div class="sheet"><div class="sheet-title">记一笔</div><div class="field-label">金额（元）</div><div class="amount-box"><span class="amount-yen">¥</span><input id="amount-input" class="amount-input" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00"></div><div class="sheet-error is-hidden" id="sheet-error">请输入有效金额（大于 0，最多 999999）</div><div class="field-label">分类</div><div class="cat-row"><div class="cat-chip" data-cat="交通">交通</div><div class="cat-chip" data-cat="住宿">住宿</div><div class="cat-chip" data-cat="餐饮">餐饮</div><div class="cat-chip" data-cat="门票">门票</div><div class="cat-chip" data-cat="温泉">温泉</div><div class="cat-chip" data-cat="购物">购物</div><div class="cat-chip cat-chip-on" data-cat="其他">其他</div></div><div class="field-label">备注</div><input id="note-input" class="note-input" type="text" maxlength="40" autocomplete="off" placeholder="备注（可选），例如 午饭 / 打车"><div class="sheet-actions"><div class="sheet-btn sheet-cancel" id="sheet-cancel">取消</div><div class="sheet-btn sheet-save" id="sheet-save">保存</div></div></div></div><div class="modal-mask is-hidden" id="delete-modal"><div class="modal"><div class="modal-title">删除这笔记录？</div><div class="modal-content" id="delete-content"></div><div class="modal-actions"><div class="modal-btn" id="delete-cancel">取消</div><div class="modal-btn danger" id="delete-confirm">删除</div></div></div></div>
+<div class="topbar"><div class="topbar-row"><div class="brand"><span class="brand-dot">●</span>CD机逃跑计划</div><div class="topbar-tag">Spend</div></div></div><div class="hero hero-budget"><img class="hero-img" src="hero-dusk.jpg"><div class="hero-scrim"></div><div class="hero-inner" style="padding-top: 64px"><div class="eyebrow">SPENDING · 2026 WINTER</div><div class="h1">钱花在哪</div><div class="hero-sub">4 天 3 晚 · 随手记下每一笔，数据只在本机。</div></div></div><div class="spend"><div class="spend-label">已花费</div><div class="spend-line"><span class="spend-currency">¥</span><span class="spend-num" id="spend-num">0.00</span></div><div class="spend-sub">已记 <span id="entry-count">0</span> 笔 · 按实际支付记录，不自动分摊</div><div class="add-btn" id="add-btn">+ 记一笔</div></div><div class="section"><div class="eyebrow">LEDGER</div><div class="h2">明细</div><div class="section-sub">已记 <span id="entry-count-2">0</span> 笔，点任意一笔可删除。</div><div class="expenses is-hidden" id="expense-list"></div><div class="empty" id="empty-state"><div class="empty-title">还没有记录</div><div class="empty-sub">点上面的「记一笔」，把实际花掉的每一笔记下来。记录只保存在本机，换手机不同步。</div></div></div><div class="ref" id="budget-ref"><div class="ref-head" id="ref-head"><div class="ref-left"><div class="eyebrow">BEFORE YOU GO</div><div class="ref-title">行前预算参考</div><div class="ref-sub">1,400–2,700 元 / 人 · 点开看拆分</div></div><div class="ref-toggle" id="ref-toggle">+</div></div><div class="ref-body is-hidden" id="ref-body"><div class="ref-line"><span class="ref-num">1,400–2,700</span><span class="ref-unit">元 / 人</span></div><div class="ref-scope">2 人同行、房间平摊；不含机票、D8095、购物</div><div class="ref-rows"><div class="row"><div class="row-main"><div class="row-label">广州 → 白云机场</div><div class="row-note">网约车 130–180 元/车</div></div><div class="row-range">65–90</div></div><div class="row"><div class="row-main"><div class="row-label">龙嘉 → 长春站</div><div class="row-note">城际 9–10 元/人；打车 90–120 元/车</div></div><div class="row-range">5–60</div></div><div class="row"><div class="row-main"><div class="row-label">长春住宿 1 晚</div><div class="row-note">长春站附近 250–450 元/间</div></div><div class="row-range">125–225</div></div><div class="row"><div class="row-main"><div class="row-label">长春餐饮 + 市内交通</div><div class="row-note">含 1 顿晚饭</div></div><div class="row-range">80–150</div></div><div class="row"><div class="row-main"><div class="row-label">长白山住宿 1 晚</div><div class="row-note">二道白河 300–500 元/间；12-20 晚住延吉</div></div><div class="row-range">150–250</div></div><div class="row"><div class="row-main"><div class="row-label">长白山餐饮</div><div class="row-note">3 正餐 + 早餐</div></div><div class="row-range">200–300</div></div><div class="row"><div class="row-main"><div class="row-label">长白山镇内 / 景区打车</div><div class="row-note">站↔酒店、魔界、山门</div></div><div class="row-range">40–80</div></div><div class="row"><div class="row-main"><div class="row-label">魔界门票 + 漂流</div><div class="row-note">门票 68；漂流约 130–160</div></div><div class="row-range">200–230</div></div><div class="row"><div class="row-main"><div class="row-label">温泉 1–2 次</div><div class="row-note">按 1 次 100–200 估，两次按 350 上限</div></div><div class="row-range">100–350</div></div><div class="row"><div class="row-main"><div class="row-label">长白山 → 延吉车票</div><div class="row-note">D8091 二等（或 16:33 中转 85）</div></div><div class="row-range">85</div></div><div class="row"><div class="row-main"><div class="row-label">延吉住宿 1 晚</div><div class="row-note">延大 / 参花街附近 250–450 元/间</div></div><div class="row-range">125–225</div></div><div class="row"><div class="row-main"><div class="row-label">延吉餐饮 + 市内交通</div><div class="row-note">含水上市场、咖啡、午餐、打车</div></div><div class="row-range">150–250</div></div><div class="row"><div class="row-main"><div class="row-label">深圳机场 → 市区</div><div class="row-note">打车 100–160 元/车；接机已安排则 0</div></div><div class="row-range">50–80</div></div><div class="row"><div class="row-main"><div class="row-label">九元托运行李（如需）</div><div class="row-note">提前 App 加购比机场便宜</div></div><div class="row-range">0–200</div></div><div class="row"><div class="row-main"><div class="row-label">杂项（保险、暖宝宝等）</div></div><div class="row-range">50–100</div></div></div><div class="rows-foot">单位：元 / 人，按区间估算。</div><div class="eyebrow ref-notes-title">NOTES</div><div class="note"><div class="note-dot"></div><div class="note-text">单人出行：住宿和打车独担，在 2 人同行预算上再加约 600–1,200 元。</div></div><div class="note"><div class="note-dot"></div><div class="note-text">北坡已改到 12-19：上面 1,400–2,700 的参考价没有单独包含北坡套票（305 元/人）。如果 12-20 还去魔界 + 漂流，需在此基础上再加 305。</div></div><div class="note"><div class="note-dot"></div><div class="note-text">带滑雪（万达）：另加雪票约 400–500/天 + 松江河往返交通，至少再加 1 天，不建议塞进这趟。</div></div><div class="note"><div class="note-dot"></div><div class="note-text">住宿旺季会涨，越早订越好。</div></div></div></div><a class="cta" href="tips.html"><div class="cta-text">看预订清单</div><div class="cta-arrow">→</div></a><div class="foot"><div class="foot-brand">CD机逃跑计划</div><div class="foot-line"></div><div class="foot-text">数据截至 2026-12-16。车次、票价、营业时间均为 2026-12-16 查询，可能变动；出行前以 12306、航司 App 和景区官方为准。</div></div><div class="sheet-mask is-hidden" id="sheet-mask"><div class="sheet"><div class="sheet-title">记一笔</div><div class="field-label">金额（元）</div><div class="amount-box"><span class="amount-yen">¥</span><input id="amount-input" class="amount-input" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00"></div><div class="sheet-error is-hidden" id="sheet-error">请输入有效金额（大于 0，最多 999999）</div><div class="field-label">分类</div><div class="cat-row"><div class="cat-chip" data-cat="交通">交通</div><div class="cat-chip" data-cat="住宿">住宿</div><div class="cat-chip" data-cat="餐饮">餐饮</div><div class="cat-chip" data-cat="门票">门票</div><div class="cat-chip" data-cat="温泉">温泉</div><div class="cat-chip" data-cat="购物">购物</div><div class="cat-chip cat-chip-on" data-cat="其他">其他</div></div><div class="field-label">备注</div><input id="note-input" class="note-input" type="text" maxlength="40" autocomplete="off" placeholder="备注（可选），例如 午饭 / 打车"><div class="sheet-actions"><div class="sheet-btn sheet-cancel" id="sheet-cancel">取消</div><div class="sheet-btn sheet-save" id="sheet-save">保存</div></div></div></div><div class="modal-mask is-hidden" id="delete-modal"><div class="modal"><div class="modal-title">删除这笔记录？</div><div class="modal-content" id="delete-content"></div><div class="modal-actions"><div class="modal-btn" id="delete-cancel">取消</div><div class="modal-btn danger" id="delete-confirm">删除</div></div></div></div>
 </div>
 <div class="tabbar"><a class="tab" href="index.html"><img src="tab-itinerary.png"><span>行程</span></a><a class="tab on" href="budget.html"><img src="tab-budget-active.png"><span>花费</span></a><a class="tab" href="packing.html"><img src="tab-packing.png"><span>清单</span></a><a class="tab" href="tips.html"><img src="tab-tips.png"><span>贴士</span></a></div>
 <script>

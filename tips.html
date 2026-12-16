@@ -505,6 +505,97 @@ div, img {
   margin-top: 6px;
 }
 
+/* ---------- 行程照片 ---------- */
+.photo-strip {
+  display: flex;
+  align-items: center;
+  margin-top: 13px;
+  padding: 8px 10px;
+  background: #0f1719;
+  border: 0.5px solid rgba(47, 211, 167, 0.18);
+  border-radius: 9px;
+  font-size: 10.5px;
+  color: #9aa7ac;
+  line-height: 1.55;
+}
+
+.photo-strip-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.photo-strip-off {
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #8d9a9f;
+}
+
+.photo-strip-link {
+  flex-shrink: 0;
+  margin-left: 8px;
+  color: #2fd3a7;
+}
+
+.photo-strip-err {
+  border-color: rgba(255, 122, 107, 0.25);
+  color: #ff7a6b;
+}
+
+.tl-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.tl-title-row .tl-title {
+  flex: 1;
+  min-width: 0;
+  padding-right: 7px;
+}
+
+.tl-photo-add {
+  flex-shrink: 0;
+  margin-top: 1px;
+  padding: 2px 8px;
+  border-radius: 499.5px;
+  border: 0.5px solid rgba(47, 211, 167, 0.35);
+  color: #2fd3a7;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.tl-photos {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.tl-photo-wrap {
+  position: relative;
+  width: 66px;
+  height: 66px;
+  margin: 0 6px 6px 0;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #141d20;
+}
+
+.tl-photo {
+  width: 100%;
+  height: 100%;
+}
+
+.tl-photo-mine {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  padding: 1px 5px;
+  border-radius: 499.5px;
+  background: #2fd3a7;
+  color: #06120f;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
 .hero-budget {
   height: 300px;
 }
@@ -966,6 +1057,143 @@ div, img {
   letter-spacing: 1px;
 }
 
+/* ---------- 同行空间 ---------- */
+.space-card {
+  margin: 23px 18px 0;
+  background: #0f1719;
+  border: 0.5px solid rgba(47, 211, 167, 0.2);
+  border-radius: 14px;
+  padding: 14px 15px;
+  box-sizing: border-box;
+}
+
+.space-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.space-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-top: 4px;
+  line-height: 1.35;
+  flex: 1;
+  padding-right: 8px;
+}
+
+.space-head .space-title {
+  margin-top: 0;
+}
+
+.space-badge {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: #06120f;
+  background: #2fd3a7;
+  border-radius: 499.5px;
+  padding: 2.5px 8px;
+}
+
+.space-members {
+  margin-top: 7px;
+  font-size: 11px;
+  color: #9aa7ac;
+  line-height: 1.6;
+}
+
+.space-code-row {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  padding: 8px 10px;
+  background: #141d20;
+  border-radius: 9px;
+}
+
+.space-code-label {
+  font-size: 10.5px;
+  letter-spacing: 1px;
+  color: #2fd3a7;
+  flex-shrink: 0;
+}
+
+.space-code {
+  flex: 1;
+  min-width: 0;
+  margin-left: 9px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  letter-spacing: 3.5px;
+  color: #f7f4ec;
+  white-space: nowrap;
+}
+
+.space-copy {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: #06120f;
+  background: #2fd3a7;
+  border-radius: 499.5px;
+  padding: 4px 11px;
+}
+
+.space-hint {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #8d9a9f;
+  line-height: 1.7;
+}
+
+.space-actions {
+  display: flex;
+  margin-top: 12px;
+}
+
+.space-btn {
+  flex: 1;
+  height: 39px;
+  border-radius: 499.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.5px solid rgba(255, 255, 255, 0.18);
+  color: #c7d0d3;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.space-btn-primary {
+  background: #2fd3a7;
+  border-color: #2fd3a7;
+  color: #06120f;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.space-error {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #ff7a6b;
+  line-height: 1.6;
+}
+
+.sheet-hint {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #8d9a9f;
+  line-height: 1.7;
+}
+
+.space-code-input {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
 .hero-pack {
   height: 320px;
 }
@@ -1421,7 +1649,7 @@ a, button, .day-card, .check, .todo, .group-head, .pack-reset { -webkit-tap-high
 </head>
 <body>
 <div class="page">
-<div class="topbar"><div class="topbar-row"><div class="brand"><span class="brand-dot">●</span>CD机逃跑计划</div><div class="topbar-tag">Notes</div></div></div><div class="hero hero-tips"><img class="hero-img" src="hero-dusk.jpg"><div class="hero-scrim"></div><div class="hero-inner" style="padding-top: 64px"><div class="eyebrow">NOTES · GOOD TO KNOW</div><div class="h1">出发前</div><div class="h1 h1-tight">把事做完</div><div class="hero-sub">预订清单、关键数字与备用方案。</div></div></div><div class="section"><div class="eyebrow">BOOKING CHECKLIST</div><div class="h2">预订清单</div><div class="section-sub">点一下勾掉；已勾 <span id="todo-done">0</span>/<span id="todo-total">13</span>，记录只保存在本机。</div><div class="todo-groups"><div class="todo-group" data-group="0"><div class="todo-head"><div class="todo-prio">P0</div><div class="todo-label">立刻做</div><div class="todo-count">0/3</div></div><div class="todo" data-g="0" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">买 12-20 长白山 → 延吉西 D8091 18:44（直达每天仅 3 趟）</div><div class="todo-meta">今天 · 12306</div></div></div><div class="todo" data-g="0" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">查九元 AQ1707 是否含免费托运，缺就提前 App 加购</div><div class="todo-meta">今天 · 九元航空订单</div></div></div><div class="todo" data-g="0" data-i="2"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">预约 12-20 北坡门票留退路（可提前 15 天，不去按规则退）</div><div class="todo-meta">今天 / 明天 · 公众号「长白山」</div></div></div></div><div class="todo-group" data-group="1"><div class="todo-head"><div class="todo-prio">P1</div><div class="todo-label">尽快订</div><div class="todo-count">0/4</div></div><div class="todo" data-g="1" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">订 12-18 长春站附近酒店（可免费取消）</div><div class="todo-meta">今天 · 携程 / 美团 / 飞猪</div></div></div><div class="todo" data-g="1" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">订 12-19 长白山住宿 1 晚（二道白河，近站 / 近镇中心）</div><div class="todo-meta">今天 · 同上</div></div></div><div class="todo" data-g="1" data-i="2"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">订 12-20 延吉住宿 1 晚（延大 / 参花街，可寄存行李）</div><div class="todo-meta">今天 · 同上</div></div></div><div class="todo" data-g="1" data-i="3"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">预约 12-18 03:50 网约车</div><div class="todo-meta">12-17 晚 · 滴滴 / 高德</div></div></div></div><div class="todo-group" data-group="2"><div class="todo-head"><div class="todo-prio">P2</div><div class="todo-label">出发前</div><div class="todo-count">0/4</div></div><div class="todo" data-g="2" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">买 12-20 魔界门票 / 漂流（现场也可，前 1 天买）</div><div class="todo-meta">12-19 · 景区 / 平台</div></div></div><div class="todo" data-g="2" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">线上值机 AQ1707（12-17 晚）、CZ5146（12-20 晚）</div><div class="todo-meta">— · 航司 App</div></div></div><div class="todo" data-g="2" data-i="2"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">12-18 晚查 D8095 检票口</div><div class="todo-meta">12-18 · 12306</div></div></div><div class="todo" data-g="2" data-i="3"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">预约 12-21 晚间接机</div><div class="todo-meta">12-17 前 · 家人 / 网约车</div></div></div></div><div class="todo-group" data-group="3"><div class="todo-head"><div class="todo-prio">P3</div><div class="todo-label">有余力</div><div class="todo-count">0/2</div></div><div class="todo" data-g="3" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">领截图里的 ¥310 机票新人礼，看能否抵酒店 / 门票</div><div class="todo-meta">今天 · App 内</div></div></div><div class="todo" data-g="3" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">买旅行保险（含航班延误 / 医疗）</div><div class="todo-meta">12-17 · 平台</div></div></div></div></div></div><div class="section"><div class="eyebrow">NUMBERS</div><div class="h2">关键数字</div><div class="facts"><div class="fact"><div class="fact-value">305 元</div><div class="fact-label">北坡套票</div><div class="fact-note">门票 105 + 班线车 35 + 环保车 85 + 主峰车 80</div></div><div class="fact"><div class="fact-value">3 趟</div><div class="fact-label">长白山 → 延吉西 直达</div><div class="fact-note">G8139 11:57 / G127 13:36 / D8091 18:44</div></div><div class="fact"><div class="fact-value">68 元</div><div class="fact-label">魔界门票</div><div class="fact-note">漂流另付约 130–160 元</div></div><div class="fact"><div class="fact-value">5:00–9:30</div><div class="fact-label">延吉水上市场</div><div class="fact-note">新址：参花街 2599 号</div></div><div class="fact"><div class="fact-value">-20℃</div><div class="fact-label">长白山 12 月下旬</div><div class="fact-note">约 -20～-13℃；日落约 15:54</div></div><div class="fact"><div class="fact-value">7 kg</div><div class="fact-label">九元手提行李</div><div class="fact-note">20×30×40cm；无行李特惠不含托运</div></div></div></div><div class="section"><div class="eyebrow">PLAN B</div><div class="h2">风险与备用</div><div class="risk"><div class="risk-no">01</div><div class="risk-text">D8091 没票或停运：改 16:33 中转（敦化 21 分钟换乘）18:10 到延吉西，或 12-21 早班中转 08:11→10:24 / 09:46→11:38（到机场约 12:30，偏紧）。</div></div><div class="risk"><div class="risk-no">02</div><div class="risk-text">AQ1707 延误 / 取消：12-18 中午到、12-19 早 08:02 才走，缓冲约 19 小时；大幅延误就改住机场附近，12-19 早打车 / 城际赶长春站。</div></div><div class="risk"><div class="risk-no">03</div><div class="risk-text">天池主峰关闭：北坡仍可看瀑布、绿渊潭、温泉蛋；把 A 当加分项，不当必选项。</div></div><div class="risk"><div class="risk-no">04</div><div class="risk-text">雾凇没出现：魔界就没看头，当场改温泉 / 镇上咖啡，别纠结。</div></div><div class="risk"><div class="risk-no">05</div><div class="risk-text">极寒：手机放内衣口袋或贴暖宝宝；漂流听景区指挥；温泉不喝酒、不空腹。</div></div><div class="risk"><div class="risk-no">06</div><div class="risk-text">九元行李：无行李特惠只有 7kg、20×30×40cm；现场买托运贵，提前 App 买。</div></div><div class="risk"><div class="risk-no">07</div><div class="risk-text">12-21 航班：15:30 起飞，13:30 前到机场；延吉市区到机场很近，但别卡点。</div></div><div class="risk"><div class="risk-no">08</div><div class="risk-text">雪天路滑：长白山打车难，预留 20–30 分钟；包车可提前让酒店帮约。</div></div></div><div class="section"><div class="eyebrow">SOURCES</div><div class="h2">数据来源</div><div class="source">长白山景区票价 / 预约：微信公众号「长白山」票务服务（北景区门票 105、池北旅游班线车 35、环保大巴 85、天池主峰车 80；可提前 15 日实名购票）。</div><div class="source">长白山 → 延吉西车次：去哪儿 2026-12-20 快照（G8139 11:57→13:53 ¥85、G127 13:36→15:16 ¥75、D8091 18:44→20:27 ¥85）。</div><div class="source">长春 → 长白山 D8095：截图 + 公开票价 ¥132 二等。</div><div class="source">九元航空行李：官网「差异化收费项目」（手提 7kg，20×30×40cm；无行李特惠不含免费托运）。</div><div class="source">延吉水上市场：延吉市商务局通告，2026-07-19 起新址「参花街 2599 号」，营业 5:00–9:30。</div><div class="source">魔界门票 68 元（百度百科）；雾凇 06:30–08:00 概率较高但不保证（平台攻略）。</div><div class="source">长白山 12 月下旬气温约 -20℃～-13℃，日落约 15:54（历史天气记录）。</div><div class="source">配图为本地生成的氛围插画，非实拍；可自行替换为旅行中的照片。</div></div><a class="cta" href="packing.html"><div class="cta-text">打开打包清单</div><div class="cta-arrow">→</div></a><div class="foot"><div class="foot-brand">CD机逃跑计划</div><div class="foot-line"></div><div class="foot-text">数据截至 2026-12-16。车次、票价、营业时间均为 2026-12-16 查询，可能变动；出行前以 12306、航司 App 和景区官方为准。</div></div>
+<div class="topbar"><div class="topbar-row"><div class="brand"><span class="brand-dot">●</span>CD机逃跑计划</div><div class="topbar-tag">Notes</div></div></div><div class="hero hero-tips"><img class="hero-img" src="hero-dusk.jpg"><div class="hero-scrim"></div><div class="hero-inner" style="padding-top: 64px"><div class="eyebrow">NOTES · GOOD TO KNOW</div><div class="h1">出发前</div><div class="h1 h1-tight">把事做完</div><div class="hero-sub">预订清单、关键数字与备用方案。</div></div></div><div class="section"><div class="eyebrow">BOOKING CHECKLIST</div><div class="h2">预订清单</div><div class="section-sub">点一下勾掉；已勾 <span id="todo-done">0</span>/<span id="todo-total">13</span>，记录只保存在本机。</div><div class="todo-groups"><div class="todo-group" data-group="0"><div class="todo-head"><div class="todo-prio">P0</div><div class="todo-label">立刻做</div><div class="todo-count">0/3</div></div><div class="todo" data-g="0" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">买 12-20 长白山 → 延吉西 D8091 18:44（直达每天仅 3 趟）</div><div class="todo-meta">今天 · 12306</div></div></div><div class="todo" data-g="0" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">查九元 AQ1707 是否含免费托运，缺就提前 App 加购</div><div class="todo-meta">今天 · 九元航空订单</div></div></div><div class="todo" data-g="0" data-i="2"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">确认 12-19 北坡 12:30–13:00 入园票；补买 / 核对班线车、环保车、主峰车票</div><div class="todo-meta">已预约，尽快核对 · 公众号「长白山」</div></div></div></div><div class="todo-group" data-group="1"><div class="todo-head"><div class="todo-prio">P1</div><div class="todo-label">尽快订</div><div class="todo-count">0/4</div></div><div class="todo" data-g="1" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">订 12-18 长春站附近酒店（可免费取消）</div><div class="todo-meta">今天 · 携程 / 美团 / 飞猪</div></div></div><div class="todo" data-g="1" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">订 12-19 长白山住宿 1 晚（二道白河，近站 / 近镇中心）</div><div class="todo-meta">今天 · 同上</div></div></div><div class="todo" data-g="1" data-i="2"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">订 12-20 延吉住宿 1 晚（延大 / 参花街，可寄存行李）</div><div class="todo-meta">今天 · 同上</div></div></div><div class="todo" data-g="1" data-i="3"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">预约 12-18 03:50 网约车</div><div class="todo-meta">12-17 晚 · 滴滴 / 高德</div></div></div></div><div class="todo-group" data-group="2"><div class="todo-head"><div class="todo-prio">P2</div><div class="todo-label">出发前</div><div class="todo-count">0/4</div></div><div class="todo" data-g="2" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">买 12-20 魔界门票 / 漂流（现场也可，前 1 天买）</div><div class="todo-meta">12-19 · 景区 / 平台</div></div></div><div class="todo" data-g="2" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">线上值机 AQ1707（12-17 晚）、CZ5146（12-20 晚）</div><div class="todo-meta">— · 航司 App</div></div></div><div class="todo" data-g="2" data-i="2"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">12-18 晚查 D8095 检票口</div><div class="todo-meta">12-18 · 12306</div></div></div><div class="todo" data-g="2" data-i="3"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">预约 12-21 晚间接机</div><div class="todo-meta">12-17 前 · 家人 / 网约车</div></div></div></div><div class="todo-group" data-group="3"><div class="todo-head"><div class="todo-prio">P3</div><div class="todo-label">有余力</div><div class="todo-count">0/2</div></div><div class="todo" data-g="3" data-i="0"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">领截图里的 ¥310 机票新人礼，看能否抵酒店 / 门票</div><div class="todo-meta">今天 · App 内</div></div></div><div class="todo" data-g="3" data-i="1"><div class="todo-box"><div class="todo-tick">✓</div></div><div class="todo-main"><div class="todo-text">买旅行保险（含航班延误 / 医疗）</div><div class="todo-meta">12-17 · 平台</div></div></div></div></div></div><div class="section"><div class="eyebrow">NUMBERS</div><div class="h2">关键数字</div><div class="facts"><div class="fact"><div class="fact-value">305 元</div><div class="fact-label">北坡套票</div><div class="fact-note">门票 105 + 班线车 35 + 环保车 85 + 主峰车 80</div></div><div class="fact"><div class="fact-value">3 趟</div><div class="fact-label">长白山 → 延吉西 直达</div><div class="fact-note">G8139 11:57 / G127 13:36 / D8091 18:44</div></div><div class="fact"><div class="fact-value">68 元</div><div class="fact-label">魔界门票</div><div class="fact-note">漂流另付约 130–160 元</div></div><div class="fact"><div class="fact-value">5:00–9:30</div><div class="fact-label">延吉水上市场</div><div class="fact-note">新址：参花街 2599 号</div></div><div class="fact"><div class="fact-value">-20℃</div><div class="fact-label">长白山 12 月下旬</div><div class="fact-note">约 -20～-13℃；日落约 15:54</div></div><div class="fact"><div class="fact-value">7 kg</div><div class="fact-label">九元手提行李</div><div class="fact-note">20×30×40cm；无行李特惠不含托运</div></div></div></div><div class="section"><div class="eyebrow">PLAN B</div><div class="h2">风险与备用</div><div class="risk"><div class="risk-no">01</div><div class="risk-text">D8091 没票或停运：改 16:33 中转（敦化 21 分钟换乘）18:10 到延吉西，或 12-21 早班中转 08:11→10:24 / 09:46→11:38（到机场约 12:30，偏紧）。</div></div><div class="risk"><div class="risk-no">02</div><div class="risk-text">AQ1707 延误 / 取消：12-18 中午到、12-19 早 08:02 才走，缓冲约 19 小时；大幅延误就改住机场附近，12-19 早打车 / 城际赶长春站。</div></div><div class="risk"><div class="risk-no">03</div><div class="risk-text">天池主峰关闭：北坡仍可看瀑布、绿渊潭、温泉蛋；主峰开放是加分项；按 12-19 的预约时段进北坡。</div></div><div class="risk"><div class="risk-no">04</div><div class="risk-text">雾凇没出现：魔界就没看头，当场改温泉 / 镇上咖啡，别纠结。</div></div><div class="risk"><div class="risk-no">05</div><div class="risk-text">极寒：手机放内衣口袋或贴暖宝宝；漂流听景区指挥；温泉不喝酒、不空腹。</div></div><div class="risk"><div class="risk-no">06</div><div class="risk-text">九元行李：无行李特惠只有 7kg、20×30×40cm；现场买托运贵，提前 App 买。</div></div><div class="risk"><div class="risk-no">07</div><div class="risk-text">12-21 航班：15:30 起飞，13:30 前到机场；延吉市区到机场很近，但别卡点。</div></div><div class="risk"><div class="risk-no">08</div><div class="risk-text">雪天路滑：长白山打车难，预留 20–30 分钟；12-19 还要赶 12:30 北坡入园，提前约车，只回酒店存行李。</div></div></div><div class="section"><div class="eyebrow">SOURCES</div><div class="h2">数据来源</div><div class="source">长白山景区票价 / 预约：微信公众号「长白山」票务服务（北景区门票 105、池北旅游班线车 35、环保大巴 85、天池主峰车 80；可提前 15 日实名购票）。</div><div class="source">长白山 → 延吉西车次：去哪儿 2026-12-20 快照（G8139 11:57→13:53 ¥85、G127 13:36→15:16 ¥75、D8091 18:44→20:27 ¥85）。</div><div class="source">长春 → 长白山 D8095：截图 + 公开票价 ¥132 二等。</div><div class="source">九元航空行李：官网「差异化收费项目」（手提 7kg，20×30×40cm；无行李特惠不含免费托运）。</div><div class="source">延吉水上市场：延吉市商务局通告，2026-07-19 起新址「参花街 2599 号」，营业 5:00–9:30。</div><div class="source">魔界门票 68 元（百度百科）；雾凇 06:30–08:00 概率较高但不保证（平台攻略）。</div><div class="source">长白山 12 月下旬气温约 -20℃～-13℃，日落约 15:54（历史天气记录）。</div><div class="source">配图为本地生成的氛围插画，非实拍；可自行替换为旅行中的照片。</div></div><a class="cta" href="packing.html"><div class="cta-text">打开打包清单</div><div class="cta-arrow">→</div></a><div class="foot"><div class="foot-brand">CD机逃跑计划</div><div class="foot-line"></div><div class="foot-text">数据截至 2026-12-16。车次、票价、营业时间均为 2026-12-16 查询，可能变动；出行前以 12306、航司 App 和景区官方为准。</div></div>
 </div>
 <div class="tabbar"><a class="tab" href="index.html"><img src="tab-itinerary.png"><span>行程</span></a><a class="tab" href="budget.html"><img src="tab-budget.png"><span>花费</span></a><a class="tab" href="packing.html"><img src="tab-packing.png"><span>清单</span></a><a class="tab on" href="tips.html"><img src="tab-tips-active.png"><span>贴士</span></a></div>
 <script>
