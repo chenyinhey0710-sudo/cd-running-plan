@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行程 · 长白山延吉</title>
+<style>body {
+  background: #080d0f;
+  color: #f1efe9;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+div, img {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  background: #080d0f;
+  padding-bottom: 20px;
+}
+
+/* ---------- 固定顶栏（仿参考图的品牌条） ---------- */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+}
+
+.topbar-row {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 100px 0 18px;
+}
+
+.brand {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: #f4f1ea;
+  white-space: nowrap;
+  text-shadow: 0 0.5px 6px rgba(0, 0, 0, 0.45);
+}
+
+.brand-dot {
+  color: #2fd3a7;
+  font-size: 8px;
+  margin-right: 6px;
+}
+
+.topbar-tag {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #2fd3a7;
+  text-shadow: 0 0.5px 5px rgba(0, 0, 0, 0.4);
+}
+
+.topbar-solid {
+  background: #080d0f;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.hero-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-scrim {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(8, 13, 15, 0.56) 0%, rgba(8, 13, 15, 0.3) 28%, rgba(8, 13, 15, 0.62) 68%, rgba(8, 13, 15, 0.95) 92%, #080d0f 100%);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 28px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #2fd3a7;
+  line-height: 1.4;
+}
+
+.h1 {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 40px;
+  line-height: 1.08;
+  font-weight: 700;
+  color: #f7f4ec;
+  letter-spacing: 1px;
+  margin-top: 11px;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+}
+
+.h1-tight {
+  margin-top: 0;
+}
+
+.hero-sub {
+  margin-top: 12px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: rgba(243, 240, 232, 0.84);
+  text-shadow: 0 0.5px 6px rgba(0, 0, 0, 0.5);
+}
+
+.hero-route {
+  margin-top: 7px;
+  font-size: 11.5px;
+  color: rgba(243, 240, 232, 0.6);
+  letter-spacing: 0.5px;
+  text-shadow: 0 0.5px 5px rgba(0, 0, 0, 0.45);
+}
+
+.pill {
+  margin-top: 15px;
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 499.5px;
+  border: 0.5px solid rgba(255, 255, 255, 0.22);
+  font-size: 11px;
+  color: rgba(247, 244, 236, 0.86);
+}
+
+.pill-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #2fd3a7;
+  margin-right: 7px;
+}
+
+/* ---------- 通用版块 ---------- */
+.section {
+  padding: 32px 18px 0;
+}
+
+.h2 {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 26px;
+  line-height: 1.18;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-top: 6px;
+}
+
+.section-sub {
+  font-size: 12px;
+  color: #8d9a9f;
+  margin-top: 7px;
+  line-height: 1.7;
+}
+
+/* ---------- 页脚 ---------- */
+.foot {
+  padding: 42px 18px 24px;
+}
+
+.foot-brand {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 21px;
+  color: rgba(247, 244, 236, 0.92);
+  letter-spacing: 1px;
+}
+
+.foot-line {
+  height: 0.5px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 14px 0;
+}
+
+.foot-text {
+  font-size: 11px;
+  color: #6f7c81;
+  line-height: 1.8;
+}
+
+.hero-main {
+  height: 510px;
+}
+
+.hero-main .h1 {
+  font-size: 46px;
+}
+
+/* 三段大交通 */
+.legs {
+  margin-top: 17px;
+}
+
+.leg {
+  background: #101719;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 15px 16px;
+  margin-bottom: 9px;
+}
+
+.leg-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.leg-no {
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: #f7f4ec;
+  letter-spacing: 1px;
+}
+
+.leg-kind {
+  font-size: 10px;
+  color: #2fd3a7;
+  border: 0.5px solid rgba(47, 211, 167, 0.35);
+  padding: 2px 8px;
+  border-radius: 499.5px;
+  letter-spacing: 1px;
+}
+
+.leg-time {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  color: #2fd3a7;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}
+
+.leg-route {
+  font-size: 14px;
+  color: #f1efe9;
+  margin-top: 4px;
+}
+
+.leg-note {
+  font-size: 11px;
+  color: #7f8d92;
+  margin-top: 4px;
+}
+
+/* 日期卡片 */
+.day-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+
+.day-card {
+  position: relative;
+  width: 167px;
+  height: 210px;
+  border-radius: 13px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  background: #101719;
+}
+
+.day-card-on {
+  box-shadow: 0 0 0 1.5px #2fd3a7;
+}
+
+.day-card-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.day-card-shade {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(8, 13, 15, 0.18) 0%, rgba(8, 13, 15, 0.28) 42%, rgba(8, 13, 15, 0.92) 100%);
+}
+
+.day-card-top {
+  position: absolute;
+  top: 10px;
+  left: 11px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #2fd3a7;
+}
+
+.day-card-bottom {
+  position: absolute;
+  left: 11px;
+  right: 37px;
+  bottom: 11px;
+}
+
+.day-card-date {
+  font-size: 11px;
+  color: rgba(247, 244, 236, 0.72);
+  letter-spacing: 1px;
+}
+
+.day-card-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #f7f4ec;
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+.day-card-arrow {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 0.5px solid rgba(255, 255, 255, 0.35);
+  color: #f7f4ec;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.day-card-on .day-card-arrow {
+  background: #2fd3a7;
+  border-color: #2fd3a7;
+  color: #08110f;
+}
+
+/* 当天详情 */
+.day-detail {
+  padding: 26px 18px 0;
+}
+
+.day-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-top: 6px;
+  line-height: 1.15;
+}
+
+.day-meta {
+  margin-top: 9px;
+}
+
+.meta-chip {
+  display: inline-block;
+  font-size: 11px;
+  color: #f2c17a;
+  border: 0.5px solid rgba(242, 193, 122, 0.35);
+  border-radius: 499.5px;
+  padding: 3px 9px;
+}
+
+.day-note {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #a7b3b8;
+  line-height: 1.75;
+}
+
+.timeline {
+  margin-top: 18px;
+}
+
+.tl {
+  display: flex;
+  align-items: stretch;
+}
+
+.tl-time {
+  width: 82px;
+  flex-shrink: 0;
+  padding-top: 1px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  color: #2fd3a7;
+  line-height: 1.5;
+}
+
+.tl-rail {
+  width: 18px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tl-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+  background: #2fd3a7;
+}
+
+.tl-dot-travel {
+  background: #7cc4ff;
+}
+
+.tl-dot-food {
+  background: #ff9d5c;
+}
+
+.tl-dot-play {
+  background: #2fd3a7;
+}
+
+.tl-dot-rest {
+  background: #6f7f86;
+}
+
+.tl-dot-warn {
+  background: #f2c17a;
+}
+
+.tl-line {
+  width: 1px;
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  margin-top: 4px;
+}
+
+.tl-body {
+  flex: 1;
+  padding: 0 0 19px 7px;
+}
+
+.tl-title {
+  font-size: 14px;
+  color: #f1efe9;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.tl-desc {
+  font-size: 11.5px;
+  color: #8b989d;
+  line-height: 1.7;
+  margin-top: 3px;
+}
+
+/* 备选方案 */
+.alt {
+  margin-top: 6px;
+  background: #0f1719;
+  border: 0.5px solid rgba(242, 193, 122, 0.24);
+  border-left: 2px solid #f2c17a;
+  border-radius: 12px;
+  padding: 15px 15px 13px;
+}
+
+.alt-kicker {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #f2c17a;
+}
+
+.alt-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-top: 5px;
+}
+
+.alt-line {
+  font-size: 11.5px;
+  color: #9aa7ac;
+  line-height: 1.7;
+  margin-top: 6px;
+}
+
+.hero-budget {
+  height: 300px;
+}
+
+/* ---------- 已花费总览 ---------- */
+.spend {
+  padding: 28px 18px 0;
+}
+
+.spend-label {
+  font-size: 10.5px;
+  letter-spacing: 2.5px;
+  color: #2fd3a7;
+}
+
+.spend-line {
+  display: flex;
+  align-items: baseline;
+  margin-top: 7px;
+}
+
+.spend-currency {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 20px;
+  color: #8d9a9f;
+  margin-right: 5px;
+}
+
+.spend-num {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #f7f4ec;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.spend-sub {
+  margin-top: 7px;
+  font-size: 11.5px;
+  color: #8d9a9f;
+  line-height: 1.7;
+}
+
+.add-btn {
+  margin-top: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 22px;
+  border-radius: 499.5px;
+  background: #2fd3a7;
+  color: #06120f;
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ---------- 明细列表 ---------- */
+.expenses {
+  margin-top: 15px;
+}
+
+.expense {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101719;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+
+.expense-main {
+  flex: 1;
+  min-width: 0;
+  padding-right: 10px;
+}
+
+.expense-top {
+  display: flex;
+  align-items: center;
+}
+
+.expense-cat {
+  font-size: 10px;
+  color: #2fd3a7;
+  border: 0.5px solid rgba(47, 211, 167, 0.35);
+  border-radius: 499.5px;
+  padding: 2px 8px;
+  letter-spacing: 0.5px;
+  margin-right: 7px;
+  flex-shrink: 0;
+}
+
+.expense-note {
+  font-size: 13.5px;
+  color: #eceae4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.expense-time {
+  font-size: 10.5px;
+  color: #6f7c81;
+  margin-top: 4px;
+  letter-spacing: 0.5px;
+}
+
+.expense-amount {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 16px;
+  color: #f7f4ec;
+  white-space: nowrap;
+}
+
+/* ---------- 空状态 ---------- */
+.empty {
+  margin-top: 15px;
+  background: #0f1719;
+  border: 0.5px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 13px;
+  padding: 23px 16px;
+  text-align: center;
+}
+
+.empty-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f7f4ec;
+}
+
+.empty-sub {
+  font-size: 11.5px;
+  color: #8d9a9f;
+  margin-top: 6px;
+  line-height: 1.7;
+}
+
+/* ---------- 行前预算参考（可折叠） ---------- */
+.ref {
+  margin: 32px 18px 0;
+  background: #101719;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.ref-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 15px;
+}
+
+.ref-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.ref-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-top: 4px;
+}
+
+.ref-sub {
+  font-size: 11px;
+  color: #8d9a9f;
+  margin-top: 4px;
+  line-height: 1.6;
+}
+
+.ref-toggle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 0.5px solid rgba(255, 255, 255, 0.18);
+  color: #c7d0d3;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.ref-body {
+  border-top: 0.5px solid rgba(255, 255, 255, 0.05);
+  padding: 3px 15px 13px;
+}
+
+.ref-line {
+  display: flex;
+  align-items: baseline;
+  margin-top: 10px;
+}
+
+.ref-num {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f7f4ec;
+}
+
+.ref-unit {
+  font-size: 12px;
+  color: #8d9a9f;
+  margin-left: 7px;
+}
+
+.ref-scope {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #8d9a9f;
+  line-height: 1.7;
+}
+
+.ref-rows {
+  margin-top: 9px;
+}
+
+.ref-notes-title {
+  margin-top: 17px;
+}
+
+/* ---------- 行前预算的行样式 ---------- */
+.row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.06);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row-main {
+  flex: 1;
+  padding-right: 12px;
+}
+
+.row-label {
+  font-size: 13.5px;
+  color: #eaeae4;
+  line-height: 1.5;
+}
+
+.row-note {
+  font-size: 10.5px;
+  color: #74828a;
+  line-height: 1.6;
+  margin-top: 3px;
+}
+
+.row-range {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13.5px;
+  color: #2fd3a7;
+  white-space: nowrap;
+  line-height: 1.7;
+}
+
+.rows-foot {
+  margin-top: 8px;
+  font-size: 10px;
+  color: #5f6d73;
+  letter-spacing: 0.5px;
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 11px;
+}
+
+.note-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #2fd3a7;
+  margin-top: 8px;
+  margin-right: 9px;
+  flex-shrink: 0;
+}
+
+.note-text {
+  flex: 1;
+  font-size: 12px;
+  color: #9aa7ac;
+  line-height: 1.75;
+}
+
+/* 仿参考图的绿色胶囊按钮 */
+.cta {
+  margin: 29px 18px 0;
+  background: #2fd3a7;
+  border-radius: 499.5px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 23px;
+}
+
+.cta-text {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #06120f;
+  letter-spacing: 1px;
+}
+
+.cta-arrow {
+  font-size: 21px;
+  color: #06120f;
+}
+
+/* ---------- 记一笔底部弹层 ---------- */
+.sheet-mask {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.62);
+  z-index: 260;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sheet {
+  width: 100%;
+  background: #0f1719;
+  border-radius: 18px 18px 0 0;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.08);
+  padding: 17px 18px calc(28px + env(safe-area-inset-bottom));
+  box-sizing: border-box;
+}
+
+.sheet-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #f7f4ec;
+}
+
+.field-label {
+  margin-top: 15px;
+  font-size: 10.5px;
+  letter-spacing: 2px;
+  color: #2fd3a7;
+}
+
+.amount-box {
+  display: flex;
+  align-items: baseline;
+  margin-top: 4px;
+  padding: 3px 0 5px;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.12);
+}
+
+.amount-yen {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  color: #f7f4ec;
+  margin-right: 6px;
+}
+
+.amount-input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  line-height: 48px;
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-size: 32px;
+  color: #f7f4ec;
+  border: none;
+  background: transparent;
+}
+
+.sheet-error {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #ff7a6b;
+}
+
+.cat-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.cat-chip {
+  margin: 0 7px 7px 0;
+  padding: 5px 12px;
+  border-radius: 499.5px;
+  border: 0.5px solid rgba(255, 255, 255, 0.16);
+  font-size: 12px;
+  color: #c7d0d3;
+}
+
+.cat-chip-on {
+  background: #2fd3a7;
+  border-color: #2fd3a7;
+  color: #06120f;
+  font-weight: 600;
+}
+
+.note-input {
+  margin-top: 7px;
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border-radius: 9px;
+  background: #141d20;
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  font-size: 13px;
+  color: #f1efe9;
+}
+
+.sheet-actions {
+  display: flex;
+  margin-top: 20px;
+}
+
+.sheet-btn {
+  flex: 1;
+  height: 46px;
+  border-radius: 499.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+}
+
+.sheet-cancel {
+  margin-right: 9px;
+  border: 0.5px solid rgba(255, 255, 255, 0.18);
+  color: #c7d0d3;
+}
+
+.sheet-save {
+  background: #2fd3a7;
+  color: #06120f;
+  font-weight: 700;
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+  letter-spacing: 1px;
+}
+
+.hero-pack {
+  height: 320px;
+}
+
+.hero-pack .hero-scrim {
+  background: linear-gradient(180deg, rgba(8, 13, 15, 0.8) 0%, rgba(8, 13, 15, 0.58) 32%, rgba(8, 13, 15, 0.72) 68%, rgba(8, 13, 15, 0.96) 92%, #080d0f 100%);
+}
+
+.pack-head {
+  padding: 28px 18px 0;
+}
+
+.pack-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.pack-label {
+  font-size: 13px;
+  color: #a7b3b8;
+  letter-spacing: 0.5px;
+}
+
+.pack-num {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  color: #2fd3a7;
+  margin: 0 2px;
+}
+
+.pack-reset {
+  font-size: 11px;
+  color: #8d9a9f;
+  border: 0.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 499.5px;
+  padding: 4px 13px;
+}
+
+.bar {
+  height: 3px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  margin-top: 11px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: #2fd3a7;
+  border-radius: 3px;
+  transition: width 0.25s;
+}
+
+.pack-hint {
+  font-size: 10px;
+  color: #66747a;
+  margin-top: 7px;
+}
+
+.groups {
+  padding: 20px 18px 0;
+}
+
+.group {
+  background: #101719;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 13px;
+  margin-bottom: 9px;
+  overflow: hidden;
+}
+
+.group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+}
+
+.group-left {
+  display: flex;
+  align-items: baseline;
+}
+
+.group-title {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #f7f4ec;
+  letter-spacing: 0.5px;
+}
+
+.group-count {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11px;
+  color: #7f8d92;
+  margin-left: 8px;
+}
+
+.group-toggle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 0.5px solid rgba(255, 255, 255, 0.18);
+  color: #c7d0d3;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.group-body {
+  padding: 0 14px 6px;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.05);
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  padding: 11px 0;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.04);
+}
+
+.check:last-child {
+  border-bottom: none;
+}
+
+.box {
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  margin-right: 9px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box-tick {
+  font-size: 12px;
+  color: #08110f;
+  opacity: 0;
+  line-height: 1;
+}
+
+.check-on .box {
+  background: #2fd3a7;
+  border-color: #2fd3a7;
+}
+
+.check-on .box-tick {
+  opacity: 1;
+}
+
+.check-text {
+  flex: 1;
+  font-size: 12.5px;
+  color: #dfe4e2;
+  line-height: 1.6;
+}
+
+.check-on .check-text {
+  color: #7b898e;
+  text-decoration: line-through;
+}
+
+.hero-tips {
+  height: 340px;
+}
+
+/* 预订清单 */
+.todo-groups {
+  margin-top: 18px;
+}
+
+.todo-group {
+  background: #101719;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 13px;
+  padding: 13px 14px 5px;
+  margin-bottom: 9px;
+}
+
+.todo-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.todo-prio {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #08110f;
+  background: #2fd3a7;
+  border-radius: 4px;
+  padding: 1px 6px;
+  letter-spacing: 0.5px;
+}
+
+.todo-label {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f7f4ec;
+  margin-left: 8px;
+}
+
+.todo-count {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11px;
+  color: #7f8d92;
+  margin-left: auto;
+}
+
+.todo {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.05);
+}
+
+.todo:last-child {
+  border-bottom: none;
+}
+
+.todo-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  margin-right: 8px;
+  margin-top: 3px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.todo-tick {
+  font-size: 11px;
+  color: #08110f;
+  opacity: 0;
+  line-height: 1;
+}
+
+.todo-on .todo-box {
+  background: #2fd3a7;
+  border-color: #2fd3a7;
+}
+
+.todo-on .todo-tick {
+  opacity: 1;
+}
+
+.todo-main {
+  flex: 1;
+}
+
+.todo-text {
+  font-size: 12.5px;
+  color: #e6e9e7;
+  line-height: 1.6;
+}
+
+.todo-on .todo-text {
+  color: #7b898e;
+  text-decoration: line-through;
+}
+
+.todo-meta {
+  font-size: 10.5px;
+  color: #6f7c81;
+  margin-top: 3px;
+  letter-spacing: 0.5px;
+}
+
+/* 关键数字 */
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+
+.fact {
+  width: 166.5px;
+  min-height: 104px;
+  background: #101719;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 14px 13px;
+  margin-bottom: 9px;
+}
+
+.fact-value {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 23px;
+  font-weight: 700;
+  color: #2fd3a7;
+  line-height: 1.15;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.fact-label {
+  font-size: 11.5px;
+  color: #e6e9e7;
+  margin-top: 7px;
+  line-height: 1.5;
+}
+
+.fact-note {
+  font-size: 10px;
+  color: #74828a;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+
+/* 风险与备用 */
+.risk {
+  display: flex;
+  align-items: flex-start;
+  padding: 13px 0;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.06);
+}
+
+.risk-no {
+  width: 26px;
+  flex-shrink: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  color: #2fd3a7;
+  padding-top: 2px;
+  letter-spacing: 0.5px;
+}
+
+.risk-text {
+  flex: 1;
+  font-size: 12.5px;
+  color: #b9c2c5;
+  line-height: 1.75;
+}
+
+/* 数据来源 */
+.source {
+  font-size: 10.5px;
+  color: #6f7c81;
+  line-height: 1.8;
+  margin-top: 9px;
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* 仿参考图的绿色胶囊按钮 */
+.cta {
+  margin: 29px 18px 0;
+  background: #2fd3a7;
+  border-radius: 499.5px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 23px;
+}
+
+.cta-text {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #06120f;
+  letter-spacing: 1px;
+}
+
+.cta-arrow {
+  font-size: 21px;
+  color: #06120f;
+}
+
+html, body { margin: 0; padding: 0; width: 100%; }
+body { background: #080d0f; min-height: 100vh; overflow-x: hidden; }
+img { display: block; }
+.hero-img, .day-card-img { object-fit: cover; }
+::-webkit-scrollbar { display: none; }
+.page { padding-bottom: 84px; }
+
+.statusbar { position: fixed; top: 0; left: 0; right: 0; height: 44px; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 24px 0 28px; color: #fff; font-size: 14px; font-weight: 600; letter-spacing: 0.2px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; pointer-events: none; }
+.sb-right { display: flex; align-items: center; }
+.sb-bars { display: flex; align-items: flex-end; margin-right: 5px; }
+.sb-bars i { display: block; width: 3px; margin-left: 2px; background: #fff; border-radius: 1px; }
+.sb-bars i:nth-child(1) { height: 4px; }
+.sb-bars i:nth-child(2) { height: 7px; }
+.sb-bars i:nth-child(3) { height: 10px; }
+.sb-bars i:nth-child(4) { height: 13px; }
+.sb-net { font-size: 11px; margin-right: 4px; }
+.sb-batt { width: 22px; height: 11px; border: 1px solid rgba(255,255,255,0.8); border-radius: 3px; padding: 1px; margin-left: 6px; position: relative; }
+.sb-batt:after { content: ""; position: absolute; right: -3px; top: 3px; width: 2px; height: 5px; background: #fff; border-radius: 1px; }
+.sb-batt b { display: block; width: 78%; height: 100%; background: #fff; border-radius: 1px; }
+
+.capsule { position: fixed; top: 50px; right: 8px; z-index: 101; width: 87px; height: 32px; border-radius: 16px; background: rgba(255,255,255,0.9); color: #111; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; }
+.capsule .cap-dots { letter-spacing: 2px; }
+.capsule .cap-line { width: 1px; height: 16px; background: rgba(0,0,0,0.15); margin: 0 7px; }
+
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 99; height: 60px; background: #0a1012; border-top: 1px solid rgba(255,255,255,0.07); display: flex; }
+.tabbar .tab { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 10px; color: #6e7c82; text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.tabbar .tab img { width: 24px; height: 24px; margin-bottom: 3px; opacity: 0.92; }
+.tabbar .tab.on { color: #2fd3a7; }
+
+.is-hidden { display: none !important; }
+a.cta { text-decoration: none; }
+.day-card, .check, .group-head, .pack-reset, .todo { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.day-card:active, .check:active, .group-head:active, .todo:active, .pack-reset:active, .modal-btn:active { opacity: 0.78; }
+
+.modal-mask { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.58); z-index: 300; display: flex; align-items: center; justify-content: center; }
+.modal { width: 280px; background: #1c2326; border-radius: 14px; overflow: hidden; color: #f7f4ec; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55); }
+.modal-title { text-align: center; font-size: 17px; font-weight: 600; padding: 24px 20px 6px; }
+.modal-content { text-align: center; font-size: 14px; color: #a7b3b8; padding: 0 22px 22px; }
+.modal-actions { display: flex; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.modal-btn { flex: 1; text-align: center; padding: 14px 0; font-size: 16px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.modal-btn + .modal-btn { border-left: 1px solid rgba(255, 255, 255, 0.12); }
+.modal-btn.primary { color: #2fd3a7; font-weight: 600; }
+.modal-btn.danger { color: #ff7a6b; font-weight: 600; }
+.amount-input:focus, .note-input:focus { outline: none; }
+.amount-input::placeholder { color: #3f4c52; }
+.note-input::placeholder { color: #5c6a70; }
+.amount-input, .note-input { -webkit-appearance: none; appearance: none; }
+
+/* ---------- Web version (真实网页) ---------- */
+html { background: #05090b; -webkit-text-size-adjust: 100%; }
+body { max-width: 480px; margin: 0 auto; min-height: 100vh; }
+.topbar-row { padding-left: 18px; padding-right: 18px; }
+.page { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+.tabbar { height: calc(60px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); }
+.tabbar .tab { padding-bottom: 0; }
+.day-card { width: calc(50% - 6px); }
+.day-grid { gap: 0; }
+.hero-img, .day-card-img { object-fit: cover; }
+a, button, .day-card, .check, .todo, .group-head, .pack-reset { -webkit-tap-highlight-color: transparent; }
+@media (min-width: 481px) {
+  body { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 0 90px rgba(0, 0, 0, 0.55); }
+  .topbar, .tabbar { left: 50%; right: auto; width: 480px; transform: translateX(-50%); }
+}
+</style>
+<meta name="theme-color" content="#080d0f">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="app-icon-144.png">
+<link rel="apple-touch-icon" href="app-icon-144.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CD机逃跑计划">
+</head>
+<body>
+<div class="page">
+<div class="topbar"><div class="topbar-row"><div class="brand"><span class="brand-dot">●</span>CD机逃跑计划</div><div class="topbar-tag">Itinerary</div></div></div><div class="hero hero-main"><img class="hero-img" src="hero-mountain.jpg"><div class="hero-scrim"></div><div class="hero-inner" style="padding-top: 110px"><div class="eyebrow">2026 · WINTER ESCAPE</div><div class="h1">长白山 · 延吉</div><div class="hero-sub">4 天 3 晚 · 2026.12.18 — 12.21</div><div class="hero-route">广州 → 长春 → 长白山 → 延吉 → 深圳</div><div class="pill"><div class="pill-dot"></div>长春 1 晚 · 长白山 1 晚 · 延吉 1 晚</div></div></div><div class="section"><div class="eyebrow">FLIGHTS · TRAIN</div><div class="h2">三段大交通</div><div class="legs"><div class="leg"><div class="leg-head"><div class="leg-no">AQ1707</div><div class="leg-kind">航班</div></div><div class="leg-time">12.18  06:20 → 12:25</div><div class="leg-route">广州白云 T2 → 长春龙嘉 T2</div><div class="leg-note">九元航空 · 6h05m</div></div><div class="leg"><div class="leg-head"><div class="leg-no">D8095</div><div class="leg-kind">动车</div></div><div class="leg-time">12.19  08:02 → 10:31</div><div class="leg-route">长春站 → 长白山站</div><div class="leg-note">07 车 18D · 二等 132 元</div></div><div class="leg"><div class="leg-head"><div class="leg-no">CZ5146</div><div class="leg-kind">航班</div></div><div class="leg-time">12.21  15:30 → 22:30</div><div class="leg-route">延吉朝阳川 → 深圳宝安 T3</div><div class="leg-note">南方航空 · 约 7h</div></div></div></div><div class="section"><div class="eyebrow">ITINERARY</div><div class="h2">四天，慢慢走</div><div class="section-sub">点卡片切换日期，下方时间轴会原地更新。</div><div class="day-grid"><div class="day-card day-card-on" data-day="0"><img class="day-card-img" src="day1-cangchun.jpg"><div class="day-card-shade"></div><div class="day-card-top">DAY 1</div><div class="day-card-bottom"><div class="day-card-date">12.18 周五</div><div class="day-card-title">广州 → 长春</div></div><div class="day-card-arrow">→</div></div><div class="day-card" data-day="1"><img class="day-card-img" src="day2-train.jpg"><div class="day-card-shade"></div><div class="day-card-top">DAY 2</div><div class="day-card-bottom"><div class="day-card-date">12.19 周六</div><div class="day-card-title">长春 → 长白山</div></div><div class="day-card-arrow">→</div></div><div class="day-card" data-day="2"><img class="day-card-img" src="day3-frost.jpg"><div class="day-card-shade"></div><div class="day-card-top">DAY 3</div><div class="day-card-bottom"><div class="day-card-date">12.20 周日</div><div class="day-card-title">长白山 · 二道白河</div></div><div class="day-card-arrow">→</div></div><div class="day-card" data-day="3"><img class="day-card-img" src="day4-town.jpg"><div class="day-card-shade"></div><div class="day-card-top">DAY 4</div><div class="day-card-bottom"><div class="day-card-date">12.21 周一</div><div class="day-card-title">延吉 → 深圳</div></div><div class="day-card-arrow">→</div></div></div></div><div class="day-detail" data-day="0"><div class="eyebrow">DAY 01 / 04</div><div class="day-title">广州 → 长春</div><div class="day-meta"><div class="meta-chip">广州约 15℃ → 长春约 -10℃</div></div><div class="day-note">今天只睡了 3 小时，下午轻活动，晚上早点睡。</div><div class="timeline"><div class="tl"><div class="tl-time">03:15–04:40</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">起床，去白云机场</div><div class="tl-desc">03:15 起床；03:50 网约车出发（46 分钟 / 47 公里）；04:40 到 T2，值机、托运、安检。</div></div></div><div class="tl"><div class="tl-time">06:20–12:25</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">AQ1707 广州白云 T2 → 长春龙嘉 T2</div><div class="tl-desc">飞行 6h05m，机上吃早餐、补觉。九元柜台在 T2，值机截止约 05:35。</div></div></div><div class="tl"><div class="tl-time">12:25–13:50</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">取行李 → 龙嘉站 → 长春站</div><div class="tl-desc">机场换厚衣；城际二等 9–10 元、班次多，步行到龙嘉站约 10 分钟；等车超 30 分钟就打车（约 100 元）。</div></div></div><div class="tl"><div class="tl-time">14:00–14:30</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">入住长春站附近酒店</div><div class="tl-desc">选步行 10 分钟内、可免费取消的连锁。</div></div></div><div class="tl"><div class="tl-time">15:00–16:30</div><div class="tl-rail"><div class="tl-dot tl-dot-play"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">轻活动：桂林路 / 重庆路</div><div class="tl-desc">或伪满皇宫（闭馆早，先查）。16:00 就天黑，别排太满。</div></div></div><div class="tl"><div class="tl-time">17:00–18:30</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">晚饭：锅包肉 / 烧烤 / 铁锅炖</div></div></div><div class="tl"><div class="tl-time">19:00–20:00</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">可选：东北洗浴 / 搓澡</div><div class="tl-desc">今天只睡了 3 小时，别超过 21:00。</div></div></div><div class="tl"><div class="tl-time">20:30–21:30</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div></div><div class="tl-body"><div class="tl-title">回酒店，确认次日 D8095 检票口</div><div class="tl-desc">早睡，明天 06:30 起床。</div></div></div></div></div><div class="day-detail is-hidden" data-day="1"><div class="eyebrow">DAY 02 / 04</div><div class="day-title">长春 → 长白山</div><div class="day-meta"><div class="meta-chip">长白山白天约 -15℃</div></div><div class="day-note">到镇上先适应寒冷；下午别排太重，把体力留给 12-20。</div><div class="timeline"><div class="tl"><div class="tl-time">06:30–07:30</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">起床退房，长春站吃早餐</div><div class="tl-desc">行李前一晚收好，站内或站前吃。</div></div></div><div class="tl"><div class="tl-time">08:02–10:31</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">D8095 长春站 → 长白山站</div><div class="tl-desc">07 车 18D，二等 132 元，2h29m。</div></div></div><div class="tl"><div class="tl-time">10:35–11:00</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">出站打车到二道白河酒店</div><div class="tl-desc">10–15 分钟，约 15–25 元；可让酒店接。</div></div></div><div class="tl"><div class="tl-time">11:00–12:00</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">入住 / 存行李，午餐</div><div class="tl-desc">朝鲜族汤饭、铁锅炖。</div></div></div><div class="tl"><div class="tl-time">13:00–15:30</div><div class="tl-rail"><div class="tl-dot tl-dot-play"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">慢逛镇上 或 泡温泉</div><div class="tl-desc">美人松林、咖啡馆、雪景；皇冠 / 蓝景温泉车程 20–30 分钟，约 100–250 元。</div></div></div><div class="tl"><div class="tl-time">16:30–18:00</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">回酒店休息、洗澡</div><div class="tl-desc">15:50 左右日落，16:30 回酒店。</div></div></div><div class="tl"><div class="tl-time">18:00–19:30</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">晚饭</div></div></div><div class="tl"><div class="tl-time">19:30–20:30</div><div class="tl-rail"><div class="tl-dot tl-dot-warn"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">决策时间：明天走 A 还是 C</div><div class="tl-desc">查「长白山」公众号次日天气 + 天池主峰开放；同时确认 D8091 车票和魔界门票。</div></div></div><div class="tl"><div class="tl-time">20:30–21:30</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div></div><div class="tl-body"><div class="tl-title">备好次日最厚装备</div><div class="tl-desc">暖宝宝、相机电池、保温杯；明早 06:00 起床。</div></div></div></div></div><div class="day-detail is-hidden" data-day="2"><div class="eyebrow">DAY 03 / 04</div><div class="day-title">长白山 · 二道白河</div><div class="day-meta"><div class="meta-chip">-20℃ 上下，最冷的一天</div></div><div class="day-note">主推 C 方案；天池主峰若开放且天气好，可按 Plan A 切换。</div><div class="timeline"><div class="tl"><div class="tl-time">06:00–06:30</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">起床，穿最厚衣服，去魔界</div><div class="tl-desc">距镇上约 10 分钟车程；-20℃ 左右。</div></div></div><div class="tl"><div class="tl-time">06:30–08:30</div><div class="tl-rail"><div class="tl-dot tl-dot-play"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">魔界雾凇 / 漂流</div><div class="tl-desc">门票 68 元；漂流约 130–160 元、约 40 分钟；雾凇最佳 06:30–08:30，气温越低概率越高。</div></div></div><div class="tl"><div class="tl-time">08:30–09:30</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">回酒店早餐、喝热姜茶</div></div></div><div class="tl"><div class="tl-time">09:30–11:30</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">回房间休息、整理行李</div></div></div><div class="tl"><div class="tl-time">11:30–12:00</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">退房，行李寄存前台 / 带走</div></div></div><div class="tl"><div class="tl-time">12:00–13:00</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">午餐（二道白河）</div></div></div><div class="tl"><div class="tl-time">13:00–15:45</div><div class="tl-rail"><div class="tl-dot tl-dot-play"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">温泉 或 镇上咖啡、雪地拍照</div><div class="tl-desc">若去皇冠 / 蓝景温泉，提前和司机约好送回时间。</div></div></div><div class="tl"><div class="tl-time">15:50–16:20</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">回酒店取行李</div></div></div><div class="tl"><div class="tl-time">16:20–16:45</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">打车去长白山站</div><div class="tl-desc">约 15 分钟，留缓冲。</div></div></div><div class="tl"><div class="tl-time">16:45–18:20</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">长白山站候车（站内简餐）</div><div class="tl-desc">想早到：16:33 中转（敦化 21 分钟换乘）18:10 到延吉西，85 元，需 15:50 前到站。</div></div></div><div class="tl"><div class="tl-time">18:44–20:27</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">D8091 长白山 → 延吉西</div><div class="tl-desc">二等 85 元；直达每天只 3 趟：11:57 / 13:36 / 18:44。</div></div></div><div class="tl"><div class="tl-time">20:35–21:00</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">延吉西打车到酒店</div><div class="tl-desc">延大 / 参花街附近，约 15–20 分钟，20–30 元。</div></div></div><div class="tl"><div class="tl-time">21:00–22:30</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div></div><div class="tl-body"><div class="tl-title">夜宵：延吉烤串 / 冷面 / 啤酒屋</div><div class="tl-desc">或上车前在长白山先吃。</div></div></div></div><div class="alt"><div class="alt-kicker">ALTERNATIVE</div><div class="alt-title">Plan A · 天池备选</div><div class="alt-line">12-19 晚预报晴、风力小、主峰开放时才切 A。</div><div class="alt-line">06:30 起床，07:00 出发去北坡山门（约 30 公里，35–45 分钟）。</div><div class="alt-line">08:00–14:30 北坡：先冲天池主峰（若开），再瀑布、温泉蛋、绿渊潭。</div><div class="alt-line">门票 105 + 班线车 35 + 环保车 85 + 主峰车 80 = 305 元/人。</div><div class="alt-line">14:30–15:20 回二道白河取行李；16:33 中转风险大，直接等 18:44 的 D8091。</div></div></div><div class="day-detail is-hidden" data-day="3"><div class="eyebrow">DAY 04 / 04</div><div class="day-title">延吉 → 深圳</div><div class="day-meta"><div class="meta-chip">延吉约 -12℃ → 深圳约 18℃</div></div><div class="day-note">注意 12:00 前退房；到深圳后把厚外套收好。</div><div class="timeline"><div class="tl"><div class="tl-time">06:30–07:00</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">起床</div></div></div><div class="tl"><div class="tl-time">07:00–08:20</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">水上市场</div><div class="tl-desc">新址：延吉市参花街 2599 号；营业 5:00–9:30。早餐：打糕、米肠、汤饭、泡菜、明太鱼。</div></div></div><div class="tl"><div class="tl-time">08:30–09:00</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">回酒店稍作整理</div></div></div><div class="tl"><div class="tl-time">09:00–09:30</div><div class="tl-rail"><div class="tl-dot tl-dot-play"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">延边大学网红弹幕墙</div><div class="tl-desc">免费，20 分钟够。</div></div></div><div class="tl"><div class="tl-time">09:40–11:00</div><div class="tl-rail"><div class="tl-dot tl-dot-play"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">中国朝鲜族民俗园 或 延吉咖啡馆</div><div class="tl-desc">时间紧可跳过民俗园。</div></div></div><div class="tl"><div class="tl-time">11:30–12:00</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">回酒店退房、取行李</div><div class="tl-desc">12:00 前退房。</div></div></div><div class="tl"><div class="tl-time">12:00–12:30</div><div class="tl-rail"><div class="tl-dot tl-dot-food"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">午餐：冷面 / 包饭 / 烤肉简餐</div></div></div><div class="tl"><div class="tl-time">12:30–13:00</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">打车去延吉朝阳川机场</div><div class="tl-desc">15–25 分钟，25–35 元。</div></div></div><div class="tl"><div class="tl-time">13:00–14:30</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">值机、托运、安检</div><div class="tl-desc">CZ5146 15:30 起飞；南航经济舱通常 20kg 免费，以客票为准。</div></div></div><div class="tl"><div class="tl-time">15:30–22:30</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">CZ5146 延吉朝阳川 → 深圳宝安 T3</div><div class="tl-desc">直飞约 7 小时。</div></div></div><div class="tl"><div class="tl-time">22:30–23:30</div><div class="tl-rail"><div class="tl-dot tl-dot-travel"></div><div class="tl-line"></div></div><div class="tl-body"><div class="tl-title">取行李、晚间接机 / 网约车</div><div class="tl-desc">提前和司机约好，地铁末班当天再确认。</div></div></div><div class="tl"><div class="tl-time">00:00 前后</div><div class="tl-rail"><div class="tl-dot tl-dot-rest"></div></div><div class="tl-body"><div class="tl-title">到家</div></div></div></div></div><div class="foot"><div class="foot-brand">CD机逃跑计划</div><div class="foot-line"></div><div class="foot-text">数据截至 2026-12-16。车次、票价、营业时间均为 2026-12-16 查询，可能变动；出行前以 12306、航司 App 和景区官方为准。</div></div>
+</div>
+<div class="tabbar"><a class="tab on" href="index.html"><img src="tab-itinerary-active.png"><span>行程</span></a><a class="tab" href="budget.html"><img src="tab-budget.png"><span>花费</span></a><a class="tab" href="packing.html"><img src="tab-packing.png"><span>清单</span></a><a class="tab" href="tips.html"><img src="tab-tips.png"><span>贴士</span></a></div>
+<script>
+(function () {
+  var topbar = document.querySelector('.topbar');
+  function onScroll() {
+    if (!topbar) return;
+    if (window.scrollY > 48) topbar.classList.add('topbar-solid');
+    else topbar.classList.remove('topbar-solid');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  var activeTab = document.querySelector('.tabbar a.tab.on');
+  if (activeTab) {
+    activeTab.addEventListener('click', function (event) { event.preventDefault(); });
+  }
+})();
+</script>
+<script>
+(function () {
+  var cards = document.querySelectorAll('.day-card');
+  var details = document.querySelectorAll('.day-detail');
+  function show(index) {
+    cards.forEach(function (card) {
+      card.classList.toggle('day-card-on', Number(card.getAttribute('data-day')) === index);
+    });
+    details.forEach(function (detail) {
+      detail.classList.toggle('is-hidden', Number(detail.getAttribute('data-day')) !== index);
+    });
+  }
+  cards.forEach(function (card) {
+    card.addEventListener('click', function () {
+      var index = Number(card.getAttribute('data-day'));
+      show(index);
+      try { localStorage.setItem('cd_live_day_v1', String(index)); } catch (e) {}
+    });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('cd_live_day_v1'); } catch (e) {}
+  if (saved !== null && cards[Number(saved)]) {
+    show(Number(saved));
+  }
+})();
+</script>
+</body>
+</html>

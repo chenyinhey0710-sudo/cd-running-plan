@@ -1,0 +1,22 @@
+{
+  "name": "CD机逃跑计划",
+  "short_name": "CD机逃跑计划",
+  "description": "长白山 · 延吉 4 天 3 晚旅行网页",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d0f",
+  "theme_color": "#080d0f",
+  "icons": [
+    {
+      "src": "app-icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
